@@ -1,0 +1,14 @@
+{
+  "name": "gradpath",
+  "version": "1.0.0",
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "private": true,
+  "scripts": {
+    "test": "python -m pytest -q && node browser.cjs"
+  }
+}
